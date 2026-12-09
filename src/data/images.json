@@ -1,0 +1,242 @@
+{
+  "bmw": {
+    "name": "bmw-fachada",
+    "width": 1142,
+    "height": 1377,
+    "variants": [
+      {
+        "file": "bmw-fachada-640.webp",
+        "width": 640,
+        "height": 772
+      },
+      {
+        "file": "bmw-fachada-960.webp",
+        "width": 960,
+        "height": 1158
+      },
+      {
+        "file": "bmw-fachada-1142.webp",
+        "width": 1142,
+        "height": 1377
+      }
+    ]
+  },
+  "entrada": {
+    "name": "entrada-loja",
+    "width": 1869,
+    "height": 842,
+    "variants": [
+      {
+        "file": "entrada-loja-800.webp",
+        "width": 800,
+        "height": 360
+      },
+      {
+        "file": "entrada-loja-1280.webp",
+        "width": 1280,
+        "height": 577
+      },
+      {
+        "file": "entrada-loja-1600.webp",
+        "width": 1600,
+        "height": 721
+      },
+      {
+        "file": "entrada-loja-1869.webp",
+        "width": 1869,
+        "height": 842
+      }
+    ]
+  },
+  "produtos": {
+    "name": "produtos-motor",
+    "width": 1141,
+    "height": 1378,
+    "variants": [
+      {
+        "file": "produtos-motor-640.webp",
+        "width": 640,
+        "height": 773
+      },
+      {
+        "file": "produtos-motor-960.webp",
+        "width": 960,
+        "height": 1159
+      },
+      {
+        "file": "produtos-motor-1141.webp",
+        "width": 1141,
+        "height": 1378
+      }
+    ]
+  },
+  "vw": {
+    "name": "volkswagen-cinza",
+    "width": 1152,
+    "height": 1366,
+    "variants": [
+      {
+        "file": "volkswagen-cinza-640.webp",
+        "width": 640,
+        "height": 759
+      },
+      {
+        "file": "volkswagen-cinza-960.webp",
+        "width": 960,
+        "height": 1138
+      },
+      {
+        "file": "volkswagen-cinza-1152.webp",
+        "width": 1152,
+        "height": 1366
+      }
+    ]
+  },
+  "detalhamento": {
+    "name": "detalhamento-motor",
+    "width": 1554,
+    "height": 1012,
+    "variants": [
+      {
+        "file": "detalhamento-motor-800.webp",
+        "width": 800,
+        "height": 521
+      },
+      {
+        "file": "detalhamento-motor-1200.webp",
+        "width": 1200,
+        "height": 781
+      },
+      {
+        "file": "detalhamento-motor-1554.webp",
+        "width": 1554,
+        "height": 1012
+      }
+    ]
+  },
+  "ferrari": {
+    "name": "ferrari-vermelha",
+    "width": 1556,
+    "height": 1011,
+    "variants": [
+      {
+        "file": "ferrari-vermelha-800.webp",
+        "width": 800,
+        "height": 520
+      },
+      {
+        "file": "ferrari-vermelha-1200.webp",
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "ferrari-vermelha-1556.webp",
+        "width": 1556,
+        "height": 1011
+      }
+    ]
+  },
+  "ducati": {
+    "name": "ducati-lavagem",
+    "width": 1140,
+    "height": 1380,
+    "variants": [
+      {
+        "file": "ducati-lavagem-640.webp",
+        "width": 640,
+        "height": 775
+      },
+      {
+        "file": "ducati-lavagem-960.webp",
+        "width": 960,
+        "height": 1162
+      },
+      {
+        "file": "ducati-lavagem-1140.webp",
+        "width": 1140,
+        "height": 1380
+      }
+    ]
+  },
+  "interior": {
+    "name": "interior-couro",
+    "width": 1143,
+    "height": 1376,
+    "variants": [
+      {
+        "file": "interior-couro-640.webp",
+        "width": 640,
+        "height": 770
+      },
+      {
+        "file": "interior-couro-960.webp",
+        "width": 960,
+        "height": 1156
+      },
+      {
+        "file": "interior-couro-1143.webp",
+        "width": 1143,
+        "height": 1376
+      }
+    ]
+  },
+  "ferrariPortrait": {
+    "name": "ferrari-retrato",
+    "width": 760,
+    "height": 1011,
+    "variants": [
+      {
+        "file": "ferrari-retrato-700.webp",
+        "width": 700,
+        "height": 931
+      },
+      {
+        "file": "ferrari-retrato-760.webp",
+        "width": 760,
+        "height": 1011
+      }
+    ]
+  },
+  "antes": {
+    "name": "funilaria-antes",
+    "width": 1090,
+    "height": 804,
+    "variants": [
+      {
+        "file": "funilaria-antes-640.webp",
+        "width": 640,
+        "height": 472
+      },
+      {
+        "file": "funilaria-antes-1090.webp",
+        "width": 1090,
+        "height": 804
+      }
+    ]
+  },
+  "depois": {
+    "name": "funilaria-etapa",
+    "width": 1090,
+    "height": 635,
+    "variants": [
+      {
+        "file": "funilaria-etapa-640.webp",
+        "width": 640,
+        "height": 373
+      },
+      {
+        "file": "funilaria-etapa-1090.webp",
+        "width": 1090,
+        "height": 635
+      }
+    ]
+  },
+  "logo": {
+    "width": 1368,
+    "height": 487
+  },
+  "assinatura": {
+    "width": 640,
+    "height": 87
+  }
+}

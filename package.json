@@ -1,0 +1,22 @@
+{
+  "name": "wa-lavagens-especiais",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "images": "node scripts/process-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2"
+  }
+}

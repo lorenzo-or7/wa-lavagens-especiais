@@ -1,0 +1,100 @@
+/* ==========================================================================
+   WA Lavagens Especiais · tokens (V2)
+   Identidade: grafite azulado, branco gelo e azul elétrico como acento.
+   Tipografia: Archivo variável. Títulos condensados (largura 64–72%),
+   texto corrido na largura normal. Cantos retos ou quase retos.
+   ========================================================================== */
+
+:root {
+  /* Marca (fixos) */
+  --wa-graphite: #0b0f16;
+  --wa-graphite-2: #121822;
+  --wa-ice: #eef2f6;
+  --wa-blue: #1f5fff;        /* azul elétrico: botões e realces */
+  --wa-blue-deep: #1747c8;
+  --wa-blue-bright: #6f97ff; /* azul para texto sobre fundo escuro */
+  --wa-gold: #f2b01e;        /* estrelas do Google */
+
+  /* Tipografia */
+  --font: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --cond: 66%;               /* largura dos títulos */
+  --cond-soft: 78%;
+
+  --fs-display: clamp(3.4rem, 1.2rem + 7.2vw, 8.4rem);
+  --fs-h2: clamp(2.6rem, 1.3rem + 4.2vw, 5.6rem);
+  --fs-h3: clamp(1.9rem, 1.2rem + 2vw, 3.1rem);
+  --fs-h4: clamp(1.2rem, 1.05rem + 0.45vw, 1.45rem);
+  --fs-lead: clamp(1.05rem, 0.98rem + 0.3vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-micro: 0.72rem;
+
+  /* Espaçamento */
+  --section-y: clamp(5rem, 3rem + 7vw, 10rem);
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --container: 1380px;
+  --header-h: 68px;
+
+  /* Cantos: retos. 2px apenas para suavizar o serrilhado em controles */
+  --r: 2px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-ui: 260ms;
+  --dur-reveal: 900ms;
+}
+
+/* ——— Tema escuro (padrão) ——— */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0f16;
+  --bg-2: #0f141d;
+  --surface: #141a25;
+  --surface-2: #1a2230;
+  --line: rgba(226, 234, 245, 0.12);
+  --line-strong: rgba(226, 234, 245, 0.26);
+  --text: #eef2f6;
+  --text-muted: #a6b0bf;
+  --text-faint: #7f8a9b;
+  --accent: #6f97ff;
+  --primary: #1f5fff;
+  --primary-press: #1747c8;
+  --on-primary: #f4f7ff;
+  --focus: #8fb0ff;
+  --ok: #3fd68f;
+  --off: #f08a7a;
+  --gold: #f2b01e;
+  --scroll-thumb: #3a4557;
+  --scroll-thumb-hover: #55637a;
+  --scroll-track: #0d1219;
+}
+
+/* ——— Tema claro ——— */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #eef2f6;
+  --bg-2: #e5eaf0;
+  --surface: #f8fafc;
+  --surface-2: #dde3eb;
+  --line: rgba(11, 18, 32, 0.13);
+  --line-strong: rgba(11, 18, 32, 0.28);
+  --text: #0b1220;
+  --text-muted: #445168;
+  --text-faint: #5a667b;
+  --accent: #1747c8;
+  --primary: #1f5fff;
+  --primary-press: #1747c8;
+  --on-primary: #f4f7ff;
+  --focus: #1747c8;
+  --ok: #0d7a45;
+  --off: #b3402e;
+  --gold: #b37a00;
+  --scroll-thumb: #a9b4c3;
+  --scroll-thumb-hover: #8794a7;
+  --scroll-track: #e2e7ee;
+}
